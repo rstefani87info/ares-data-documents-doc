@@ -1,0 +1,19 @@
+{
+  "name": "@ares/data-documents-doc",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "aReS document helper for doc files",
+  "main": "src/index.js",
+  "author": "Roberto Stefani",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-vm-modules $(yarn bin jest)"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  }
+}
